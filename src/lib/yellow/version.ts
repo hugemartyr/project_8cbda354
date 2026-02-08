@@ -1,0 +1,1 @@
+export const YELLOW_INTEGRATION_VERSION = "1.0.0";

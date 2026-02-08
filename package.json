@@ -1,0 +1,31 @@
+{
+  "name": "flappy-bird-clone",
+  "version": "1.0.0",
+  "description": "A production-ready Flappy Bird clone built with TypeScript and HTML5 Canvas",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "game",
+    "flappy-bird",
+    "typescript",
+    "canvas"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8",
+    "tsx": "latest"
+  },
+  "dependencies": {
+    "@erc7824/nitrolite": "latest",
+    "viem": "latest",
+    "dotenv": "latest",
+    "ws": "latest"
+  }
+}
